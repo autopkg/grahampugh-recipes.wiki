@@ -6,7 +6,7 @@
 It is able to output the following recipe types:
 
 * `-pkg-upload.jamf` recipes: these recipes will upload a package to Jamf Pro. A supplied package category is added to the package data. Optionally, the category will be created if not already existing on the Jamf server.
-• `.jamf` recipes: these recipes will upload a package to Jamf Pro, and create a smart group and a policy. These are functionally equivalent to "standard" `.jss` recipes. A supplied package category is added to the package data, and a category and icon are added to the policy. Optionally, the categories will be created if not already existing on the Jamf server. The `VersionRegexGenerator` processor can also be optionally added.
+* `.jamf` recipes: these recipes will upload a package to Jamf Pro, and create a smart group and a policy. These are functionally equivalent to "standard" `.jss` recipes. A supplied package category is added to the package data, and a category and icon are added to the policy. Optionally, the categories will be created if not already existing on the Jamf server. The `VersionRegexGenerator` processor can also be optionally added.
 
 ## How it works
 
