@@ -12,7 +12,7 @@ It is able to output the following recipe types:
 
 Run a `.pkg` or `.jss` recipe from the command line, and add `JamfRecipeMaker` as a post-processor. 
 
-### Make a pkg-upload.jamf recipe
+### Make a `-pkg-upload.jamf` recipe
 
 Here we are running `Flux.pkg` and generating `Flux-pkg-upload.jamf` in the current directory:
 
