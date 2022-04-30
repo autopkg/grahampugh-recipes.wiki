@@ -22,7 +22,7 @@ Here we are running `Flux.pkg` and generating `Flux-pkg-upload.jamf` in the curr
 
 This will create a recipe with the default identifier-prefix of `com.github.autopkg.grahampugh-recipes`. You probably want to change this. You can do this with the `RECIPE_IDENTIFIER_PREFIX` key: 
 
-    autopkg run -v --post com.github.grahampugh.recipes.postprocessors/JamfRecipeMaker Flux.pkg --key RECIPE_IDENTIFIER_PREFIX=com.company.recipes
+    autopkg run Flux.pkg --key RECIPE_IDENTIFIER_PREFIX=com.company.recipes --post com.github.grahampugh.recipes.postprocessors/JamfRecipeMaker
 
 ### Make a `.jamf` recipe
 
