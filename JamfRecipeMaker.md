@@ -44,7 +44,7 @@ To ensure the categories specified in the recipe will be created if they don't e
 
     autopkg run Flux.pkg --key make_categories=True --post com.github.grahampugh.recipes.commonprocessors/JamfRecipeMaker
 
-### Option: Set an output directory
+### Option: Set an output directory
 
 The default output directory is `.`, that is, whatever directory you are running `autopkg` in. This can be overridden with the `RECIPE_OUTPUT_PATH` key:
 
